@@ -26,7 +26,7 @@
     <semver4j.version>5.8.0</semver4j.version>
     <jline.version>3.30.17</jline.version>
     <!-- Test -->
-    <junit.version>5.14.4</junit.version>
+    <junit.version>5.14.5</junit.version>
     <assertj.version>3.27.7</assertj.version>
     <wiremock.version>3.13.2</wiremock.version>
     <jqwik.version>1.9.3</jqwik.version>
