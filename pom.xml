@@ -28,7 +28,7 @@
     <!-- Test -->
     <junit.version>5.14.4</junit.version>
     <assertj.version>3.27.7</assertj.version>
-    <wiremock.version>3.13.2</wiremock.version>
+    <wiremock.version>3.13.3</wiremock.version>
     <jqwik.version>1.9.3</jqwik.version>
     <mockito.version>5.23.0</mockito.version>
     <!-- Build plugins -->
